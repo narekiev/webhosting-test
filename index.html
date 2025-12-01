@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>GitHub Webhosting Test</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      .container {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        row-gap: 10px;
+        column-gap: 10px;
+      }
+
+      .div-1 {
+        width: 320px;
+        height: 500px;
+        /* background-color: lightblue; */
+        border: 1px solid lightgrey;
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+      }
+
+      .div-1 img {
+        height: 90%;
+        width: 300px;
+      }
+
+      a:visited,
+      a:link,
+      a:active {
+        text-decoration: none;
+        color: black;
+      }
+
+      a:hover {
+        background-color: lightblue;
+      }
+
+      a h2 {
+        text-transform: capitalize;
+        font-variant: small-caps;
+      }
+
+      h1 {
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1
+      style="
+        text-align: center;
+        text-decoration: underline;
+        text-transform: capitalize;
+      "
+    >
+      i love animals
+    </h1>
+    <div class="container">
+      <a href="./Folder0/Folder3/cat.html"
+        ><div class="div-1">
+          <img src="./Folder0/Folder3/cat.png" alt="an image for a cat" />
+          <h2>cat</h2>
+        </div></a
+      >
+      <a href="./Folder0/rabbit.html">
+        <div class="div-1">
+          <img src="./Folder0/rabbit.png" alt="an image for a rabbit" />
+          <h2>rabbit</h2>
+        </div>
+      </a>
+      <a href="./dog.html">
+        <div class="div-1">
+          <img src="./dog.png" alt="an image for a dog" />
+          <h2>dog</h2>
+        </div>
+      </a>
+      <a href="./Folder1/fish.html">
+        <div class="div-1">
+          <img src="./Folder1/fish.png" alt="an image for a fish" />
+          <h2>fish</h2>
+        </div>
+      </a>
+      <a href="./Folder1/Folder2/bird.html">
+        <div class="div-1">
+          <img src="./Folder1/Folder2/bird.png" alt="an image for a bird" />
+          <h2>bird</h2>
+        </div>
+      </a>
+    </div>
+  </body>
+</html>
